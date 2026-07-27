@@ -1,0 +1,2 @@
+# NewAutomationPracticeJuly2026
+NewAutomationPracticeJuly2026
