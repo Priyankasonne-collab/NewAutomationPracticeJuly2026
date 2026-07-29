@@ -1,0 +1,88 @@
+########################## Create GitHub Account ##################
+
+1.  Open GitHub.com
+2. click on signup button.
+3. Enter your email.
+4. Enter password, it should be unique password
+5. Enter unique username: gitUserTest
+6. click on both checkboxs
+7. click on create account button.
+8. User will receive verification code, enter and verify it.
+9. Sometime it shows puzzle to verify the account , please solve the puzzle and create account.
+
+##################### Create GitHub Repository #####################
+1. Click on create repository button.
+2. Provide repository name : AutomationPractice
+3. Provide repository description : AutomationPractice
+4. Select visibility, keep default as Public.
+5. Select readme file option. (Make it ON)
+6. Select .gitignore file select as AL
+7.Click on Create repository button
+
+##################### Install GitHub Client #####################
+1. download git client from given link
+ path : https://github.com/git-for-windows/git/releases/download/v2.55.0.windows.3/Git-2.55.0.3-64-bit.exe
+
+2. Once download the successful.
+3. Initiate the installation and continue click on next button and complete installation process.
+4. Create folder with name as GitCode in C driver.
+5. Open git terminal in GitCode folder.
+   -> open gitCode Folder.
+   - Right Click  -> show more option -> Open git bash here.
+   - It will open terminal
+
+6. git help : it will show all available git commands.
+
+#####################Clone Repository on local system #####################
+1. Go to git server.
+2. Open repository AutomationPractice 
+3. Click on Code button -> Copy repository HTTP URL
+4. Navigate back to git terminal 
+5. Run command to clone repository
+   -> git clone https://github.com/phingankar04/AutomationPractice.git
+
+6. Repository will be clone successfully, it will create a folder with Repository Name.
+  e.g. AutomationPractice
+
+########## Add file and Push to Repo #################
+1. After cloning the repository.
+2. Open your repo folder. C:\GitCode\AutomationPractice
+3. Create a text file with name : DemoFile.txt insider AutomationPractice Folder.
+4. Add some random content to the file and save it.
+5. Open git terminal in AutomationPractice folder.
+   right click insider folder -> show more option -> open git bash here.
+6. It will open terminal in AutomationPractice.
+7. Run command to check status
+   -> git status : new file will show in red color.
+
+8. Initiate git add operation
+  -> git add filename1 filename2
+
+9. check status again.
+  -> git status : file will show in green color.
+
+10. initiate git commit operation
+  -> git commit -m "added new file"
+ -> it will show below messages.
+   git config --global user.name "Phingankar04"
+   git config --global user.email "hingankarp36@gmail.com"
+
+-> Run above command one by one in the terminal
+   
+11. run command command again.
+     -> git commit -m "added new file"
+
+
+12. git push :  it will open one popup for authentication
+    -> Open in browser
+   -> Provide git hub credentials
+   -> click on Authorize git ecosystem.
+   -> push will be successful.
+
+13. check your file is uploaded to the server successfully.
+
+
+   
+
+
+ 
